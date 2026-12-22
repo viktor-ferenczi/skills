@@ -74,11 +74,11 @@ Stages at a glance: **setup** (1) → **index & tier** (2–4) → **describe** 
    so lengthy, repetitive, or generated files don't get expensive treatment.
    The model names below are examples current at the time of writing — substitute the newest equivalents of each tier.
    - Tier 1: High-complexity, usually important, small-to-medium, must be understood in full. Strong reasoning
-     model (e.g. Opus 4.8, GPT 5.5, or better).
+     model (e.g. Opus 5.6, GPT 5.5, or better).
    - Tier 2: Medium-complexity, occasionally long, simple/repetitive or low-priority. Cheaper, faster model
-     (e.g. Sonnet 4.6, GPT 5.4-Mini).
+     (e.g. Sonnet 5.6, GPT 5.4-Mini).
    - Tier 3: Large or highly repetitive/low-priority. Cheapest model or programmatic summarization
-     (e.g. Haiku 4.5, GPT 5.3-Nano).
+     (e.g. Haiku 5.5, GPT 5.3-Nano).
 
 5. Pre-process file types programmatically, without per-file AI calls where avoidable:
    - Generate initial source-code descriptions with language-appropriate documentation tools
